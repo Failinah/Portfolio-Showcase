@@ -28,7 +28,7 @@ export function Contact() {
               className="bg-white text-primary hover:bg-white/90 rounded-full h-14 px-8 text-lg font-medium group"
               asChild
             >
-              <a href="mailto:ElinHynynen@hotmail.com">
+              <a href="mailto:ElinHynynen@hotmail.com" className="inline-flex items-center">
                 <Mail className="mr-2 w-5 h-5" />
                 Say Hello
               </a>

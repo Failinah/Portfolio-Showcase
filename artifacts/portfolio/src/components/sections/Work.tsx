@@ -21,6 +21,7 @@ const projects = [
   {
     id: 3,
     title: "ReSeat Scandinavian Furniture",
+    objectPosition: "top",
     description: "Visual identity and e-commerce UX design for ReSeat — a fictional sustainable design brand selling handcrafted furniture made from 75–100% recycled materials. Goal: communicate Scandinavian warmth, sustainability, and craftsmanship through a clean digital experience.",
     tags: ["UI/UX", "Web Design", "Visual Identity", "E-commerce", "Figma"],
     image: "proj-reseat.png",
@@ -98,6 +99,7 @@ export function Work() {
                   src={`${import.meta.env.BASE_URL}images/${project.image}`} 
                   alt={project.title}
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                  style={{ objectPosition: (project as any).objectPosition ?? "center" }}
                 />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-500" />
               </div>

@@ -38,6 +38,7 @@ const projects = [
   {
     id: 5,
     title: "WoW Chronicles vol 1–3 Webdesign",
+    objectPosition: "top",
     description: "A non-commercial, fan-made web design concept for the World of Warcraft Chronicles book series. An immersive digital experience that brings epic storytelling to life through Blizzard's striking artwork and intuitive user experience.",
     tags: ["Web Design", "UI/UX", "Landing Page", "Figma", "Fantasy"],
     image: "proj-wow.png",

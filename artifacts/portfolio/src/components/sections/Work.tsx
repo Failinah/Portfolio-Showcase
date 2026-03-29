@@ -21,9 +21,9 @@ const projects = [
   {
     id: 3,
     title: "ReSeat Scandinavian Furniture",
-    description: "A Scandinavian furniture brand concept exploring sustainable design and circular economy principles through UX and visual design.",
-    tags: ["UX Design", "Visual Design", "Branding"],
-    image: "proj-2.png",
+    description: "Visual identity and e-commerce UX design for ReSeat — a fictional sustainable design brand selling handcrafted furniture made from 75–100% recycled materials. Goal: communicate Scandinavian warmth, sustainability, and craftsmanship through a clean digital experience.",
+    tags: ["UI/UX", "Web Design", "Visual Identity", "E-commerce", "Figma"],
+    image: "proj-reseat.png",
     href: "https://www.behance.net/gallery/227039757/ReSeat-Scandinavian-Furniture"
   },
   {

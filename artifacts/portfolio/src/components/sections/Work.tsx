@@ -13,9 +13,9 @@ const projects = [
   {
     id: 2,
     title: "Prototyping for Backpack Studios",
-    description: "Built a screen time reduction app prototype in Figma for Backpack Studios. Conducted UX research, created user flows, wireframes, interactive mockups, and design systems. Facilitated user testing and delivered client presentations.",
-    tags: ["Prototyping", "Figma", "UX Research", "Design Systems"],
-    image: "proj-1.png",
+    description: "Backpack Studios is a startup focused on digital wellbeing for children aged 7–12. Designed an app that helps children learn to regulate their own screen time in a playful and educational way, while giving parents a clear and safe overview — without having to be 'the bad guy'.",
+    tags: ["UI/UX", "Mobile App", "Prototyping", "Children", "Figma"],
+    image: "proj-backpack.png",
     href: "https://www.behance.net/gallery/238971139/Prototyping-for-Backpack-studios"
   },
   {

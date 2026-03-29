@@ -45,9 +45,9 @@ const projects = [
   {
     id: 6,
     title: "The PLANT: App — A School Project",
-    description: "A plant care companion app built as a school project, exploring onboarding flows, notification design, and gamification to encourage consistent plant care habits.",
-    tags: ["App Design", "UX Design", "Figma"],
-    image: "proj-1.png",
+    description: "\"All your plant-based needs, for free!\" A collaborative school project from the Interaction Design course at Stockholm Technical Institute. Designed a free app covering all plant-based needs — from plant identification to care schedules and a community marketplace.",
+    tags: ["Interaction Design", "UI/UX", "App Design", "Figma", "Brand Design"],
+    image: "proj-plant.png",
     href: "https://www.behance.net/gallery/219128697/The-PLANT-App-A-School-Projekt"
   }
 ];

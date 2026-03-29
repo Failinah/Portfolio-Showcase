@@ -4,31 +4,51 @@ import { ArrowUpRight } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "UX & Interaction Design",
-    description: "End-to-end UX work bridging user needs with business goals. Comprehensive process from early wireframes to high-fidelity prototypes.",
-    tags: ["UX Design", "Figma", "Usability Testing"],
-    image: "proj-1.png"
+    title: "TimeTrip GO",
+    description: "A time travel app that transforms complex technology into a safe and inspiring user experience. UX/UI case study with core focus on information design and UX writing. Received a Pass with Distinction (VG).",
+    tags: ["UX/UI Design", "UX Writing", "iOS/Android", "Case Study"],
+    image: "proj-timetrip.png",
+    href: "https://www.behance.net/gallery/242542819/TimeTrip-GO"
   },
   {
     id: 2,
-    title: "Service Design",
-    description: "Mapping complex customer journeys and identifying key touchpoints to significantly improve overall service experiences.",
-    tags: ["Service Design", "User Research", "Journey Mapping"],
-    image: "proj-2.png"
+    title: "Prototyping for Backpack Studios",
+    description: "Built a screen time reduction app prototype in Figma for Backpack Studios. Conducted UX research, created user flows, wireframes, interactive mockups, and design systems. Facilitated user testing and delivered client presentations.",
+    tags: ["Prototyping", "Figma", "UX Research", "Design Systems"],
+    image: "proj-1.png",
+    href: "https://www.behance.net/gallery/238971139/Prototyping-for-Backpack-studios"
   },
   {
     id: 3,
-    title: "Design Systems",
-    description: "Building scalable, consistent, and accessible component libraries that empower product teams to move faster.",
-    tags: ["Design Systems", "Figma", "Frontend"],
-    image: "proj-3.png"
+    title: "ReSeat Scandinavian Furniture",
+    description: "A Scandinavian furniture brand concept exploring sustainable design and circular economy principles through UX and visual design.",
+    tags: ["UX Design", "Visual Design", "Branding"],
+    image: "proj-2.png",
+    href: "https://www.behance.net/gallery/227039757/ReSeat-Scandinavian-Furniture"
   },
   {
     id: 4,
-    title: "Visual Merchandising & Brand",
-    description: "11 years leading visual identity, impactful store campaigns, and team execution at Clas Ohlson — from Sales Assistant to Team Leader.",
-    tags: ["Visual Identity", "Leadership", "Campaigns"],
-    image: "proj-4.png"
+    title: "UX Research for Ergostone",
+    description: "Comprehensive UX research process for Ergostone, including user interviews, competitor analysis, and synthesised insights to inform product design decisions.",
+    tags: ["UX Research", "User Interviews", "Insights"],
+    image: "proj-3.png",
+    href: "https://www.behance.net/gallery/225444137/UX-Research-for-Ergostone"
+  },
+  {
+    id: 5,
+    title: "WoW Chronicles vol 1–3 Webdesign",
+    description: "Web design concept for a multi-volume editorial series, balancing rich visual storytelling with clear information architecture and readability.",
+    tags: ["Web Design", "Editorial", "UI Design"],
+    image: "proj-4.png",
+    href: "https://www.behance.net/gallery/224593825/WoW-Chronicles-vol-1-3-Webdesign"
+  },
+  {
+    id: 6,
+    title: "The PLANT: App — A School Project",
+    description: "A plant care companion app built as a school project, exploring onboarding flows, notification design, and gamification to encourage consistent plant care habits.",
+    tags: ["App Design", "UX Design", "Figma"],
+    image: "proj-1.png",
+    href: "https://www.behance.net/gallery/219128697/The-PLANT-App-A-School-Projekt"
   }
 ];
 
@@ -63,7 +83,7 @@ export function Work() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-16">
           {projects.map((project, index) => (
             <motion.a
-              href="https://www.behance.net/elinhynynen1/projects"
+              href={project.href}
               target="_blank"
               rel="noopener noreferrer"
               key={project.id}

@@ -1,0 +1,28 @@
+packages:
+  "framer-motion": "For smooth scroll reveals and page transitions fitting the premium editorial aesthetic"
+  "lucide-react": "For beautiful, consistent iconography throughout the portfolio"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-texture.png"
+    description: "Subtle, minimalist abstract background texture in warm off-white, cream, and very soft terracotta. Gentle grainy gradient, editorial Scandinavian style, extremely light and airy."
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/proj-1.png"
+    description: "Minimalist abstract composition representing UX design and wireframes. Soft geometric shapes, beige, cream, and dusty rose colors. Editorial style."
+    aspect_ratio: "4:3"
+  - path: "artifacts/portfolio/public/images/proj-2.png"
+    description: "Minimalist abstract composition representing service design and journey mapping. Soft flowing lines and connected nodes. Beige, cream, and terracotta colors. Editorial style."
+    aspect_ratio: "4:3"
+  - path: "artifacts/portfolio/public/images/proj-3.png"
+    description: "Minimalist abstract composition representing design systems. Neatly arranged structural geometric blocks. Beige, cream, and muted warm tones. Editorial style."
+    aspect_ratio: "4:3"
+  - path: "artifacts/portfolio/public/images/proj-4.png"
+    description: "Minimalist abstract composition representing retail visual merchandising. Elegant spatial arrangement of soft shapes. Beige, cream, and soft terracotta. Editorial style."
+    aspect_ratio: "4:3"
+
+notes:
+  - The portfolio is a static frontend application
+  - Data is hardcoded as per requirements, no API routes or backend hooks are needed
+  - Uses Framer Motion for scroll-triggered reveal animations
+  - Smooth scrolling is enabled globally in CSS

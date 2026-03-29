@@ -29,9 +29,9 @@ const projects = [
   {
     id: 4,
     title: "UX Research for Ergostone",
-    description: "Comprehensive UX research process for Ergostone, including user interviews, competitor analysis, and synthesised insights to inform product design decisions.",
-    tags: ["UX Research", "User Interviews", "Insights"],
-    image: "proj-3.png",
+    description: "A group UX research project conducted at Stockholm Technical Institute (winter 2024–2025) for Ergostone, a real company manufacturing premium heating pads. Delivered actionable insights on how to better reach their customer base, plus an independent high-fidelity wireframe prototype.",
+    tags: ["UX Research", "UI/UX", "Figma", "Wireframing", "Web Design"],
+    image: "proj-ergostone.png",
     href: "https://www.behance.net/gallery/225444137/UX-Research-for-Ergostone"
   },
   {

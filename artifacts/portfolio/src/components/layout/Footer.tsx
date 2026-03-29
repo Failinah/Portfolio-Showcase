@@ -19,7 +19,7 @@ export function Footer() {
             <ArrowUpRight className="w-3 h-3 opacity-50 group-hover:opacity-100 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
           </a>
           <a 
-            href="https://www.linkedin.com" 
+            href="https://linkedin.com/in/elin-hynynen-544306327" 
             target="_blank" 
             rel="noopener noreferrer"
             className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors flex items-center gap-1 group"

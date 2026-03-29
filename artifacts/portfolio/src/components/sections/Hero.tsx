@@ -51,7 +51,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-lg text-foreground/80 max-w-2xl mb-12 leading-relaxed"
           >
-            I'm Elin — a designer based in Sweden with 10+ years of experience bridging user needs and business goals across retail, SaaS, and service design.
+            I'm Elin — a UX designer based in Sweden. With 11 years in retail and leadership, I transitioned into UX design with a unique perspective on the customer journey, combining research-driven design with a strong business sense to create intuitive experiences that matter.
           </motion.p>
 
           <motion.div 

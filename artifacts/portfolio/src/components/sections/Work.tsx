@@ -26,7 +26,7 @@ const projects = [
   {
     id: 4,
     title: "Visual Merchandising & Brand",
-    description: "10+ years leading visual identity, impactful store campaigns, and team execution at major retail brands.",
+    description: "11 years leading visual identity, impactful store campaigns, and team execution at Clas Ohlson — from Sales Assistant to Team Leader.",
     tags: ["Visual Identity", "Leadership", "Campaigns"],
     image: "proj-4.png"
   }

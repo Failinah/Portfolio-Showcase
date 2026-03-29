@@ -43,10 +43,10 @@ export function About() {
             className="lg:col-span-5 prose prose-lg prose-p:text-muted-foreground prose-p:leading-relaxed"
           >
             <p className="text-xl md:text-2xl font-display text-foreground leading-snug mb-8">
-              With a background spanning visual merchandising, team leadership, and UX design, I bring a holistic perspective to designing products that are both beautiful and functional.
+              With 11 years in retail and leadership, I transitioned into UX design with a unique perspective on the customer journey.
             </p>
             <p>
-              I thrive in agile environments, love facilitating user research, and care deeply about inclusive, accessible design. My journey from retail spaces to digital spaces has taught me that great design is always about how you make the user feel.
+              I combine research-driven design with a strong business sense to create intuitive experiences that simplify life for users while driving measurable value for the brand. I thrive in agile environments, love facilitating user research, and care deeply about inclusive, accessible design.
             </p>
           </motion.div>
 

@@ -28,14 +28,14 @@ export function Contact() {
               className="bg-white text-primary hover:bg-white/90 rounded-full h-14 px-8 text-lg font-medium group"
               asChild
             >
-              <a href="mailto:hello@elinhynynen.com">
+              <a href="mailto:ElinHynynen@hotmail.com">
                 <Mail className="mr-2 w-5 h-5" />
                 Say Hello
               </a>
             </Button>
             
             <a 
-              href="https://www.linkedin.com" 
+              href="https://linkedin.com/in/elin-hynynen-544306327" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-primary-foreground/80 hover:text-white font-medium flex items-center gap-2 group transition-colors"

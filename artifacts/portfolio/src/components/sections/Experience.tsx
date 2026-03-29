@@ -3,24 +3,24 @@ import { motion } from "framer-motion";
 const experiences = [
   {
     id: 1,
-    role: "UX/Product Designer",
-    company: "Freelance & Various",
-    period: "Recent Focus",
-    description: "Executing end-to-end design processes including wireframing, prototyping, usability testing, and establishing scalable design systems for digital products."
+    role: "UX Design Intern",
+    company: "ATG Trav och Galopp",
+    period: "9 Feb 2026 – 3 May 2026",
+    description: "Working as a UX designer across two agile teams (the Design System team and the Tillsammans team), contributing to user-centered design of ATG.se and the ATG app. Responsibilities include research, ideation, prototyping and testing, in close collaboration with product owners, developers and designers."
   },
   {
     id: 2,
-    role: "Team Leader & Visual Merchandiser",
-    company: "H&M",
-    period: "2013 – Present (Leave of Absence)",
-    description: "Led visual merchandising, signage, and major campaign execution. Managed store identity, team leadership, and large-scale project implementations."
+    role: "UX Design Intern",
+    company: "Backpack Studios",
+    period: "Sept 22 – Nov 16, 2025",
+    description: "Built a screen time reduction app prototype in Figma. Conducted UX research, created user flows, wireframes, interactive mockups, and design systems. Facilitated user testing and delivered client presentations."
   },
   {
     id: 3,
-    role: "Education in Aesthetics & Music",
-    company: "Estetiska programmet",
-    period: "Foundation",
-    description: "Developed a strong foundation in aesthetics, creativity, and artistic expression which continues to inform my structural design sensibilities today."
+    role: "Team Leader & Visual Merchandiser",
+    company: "Clas Ohlson",
+    period: "2013 – Present (Leave of absence during studies)",
+    description: "Led visual merchandising, signage, campaign execution, store identity, team leadership, and project management to meet goals and deadlines. Additional roles held: Sales Assistant, Department Manager, Project Team Member."
   }
 ];
 
@@ -36,7 +36,7 @@ export function Experience() {
           className="mb-16 md:mb-24 text-center max-w-2xl mx-auto"
         >
           <h2 className="text-4xl md:text-5xl font-display font-medium text-foreground mb-6">Experience</h2>
-          <p className="text-muted-foreground text-lg">A decade of bridging visual communication, user experience, and team leadership.</p>
+          <p className="text-muted-foreground text-lg">From retail leadership to UX design — a career built on understanding people.</p>
         </motion.div>
 
         <div className="max-w-3xl mx-auto relative">
@@ -81,7 +81,15 @@ export function Experience() {
             className="mt-16 text-center"
           >
             <p className="text-muted-foreground italic text-sm">
-              *Several additional roles and extensive history available on <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline underline-offset-4">LinkedIn</a>.
+              *Several additional roles and full work history available on{" "}
+              <a
+                href="https://linkedin.com/in/elin-hynynen-544306327"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:underline underline-offset-4"
+              >
+                LinkedIn
+              </a>.
             </p>
           </motion.div>
         </div>

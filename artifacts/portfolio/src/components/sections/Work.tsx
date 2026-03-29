@@ -5,6 +5,7 @@ const projects = [
   {
     id: 1,
     title: "TimeTrip GO",
+    objectPosition: "top",
     description: "A time travel app that transforms complex technology into a safe and inspiring user experience. UX/UI case study with core focus on information design and UX writing. Received a Pass with Distinction (VG).",
     tags: ["UX/UI Design", "UX Writing", "iOS/Android", "Case Study"],
     image: "proj-timetrip.png",

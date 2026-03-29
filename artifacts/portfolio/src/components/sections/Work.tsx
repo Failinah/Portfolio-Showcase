@@ -13,6 +13,7 @@ const projects = [
   {
     id: 2,
     title: "Prototyping for Backpack Studios",
+    objectPosition: "top",
     description: "Backpack Studios is a startup focused on digital wellbeing for children aged 7–12. Designed an app that helps children learn to regulate their own screen time in a playful and educational way, while giving parents a clear and safe overview — without having to be 'the bad guy'.",
     tags: ["UI/UX", "Mobile App", "Prototyping", "Children", "Figma"],
     image: "proj-backpack.png",
